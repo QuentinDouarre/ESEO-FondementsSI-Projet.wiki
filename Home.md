@@ -1,6 +1,19 @@
 ```mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'neutral' } }%%
 flowchart TD
+  subgraph legend["Légende"]
+    subgraph legend_difficulte["Difficulté"]
+        leg_facile["Facile"]
+        leg_facile:::Facile
+    end
+    subgraph legend_fork[" "]
+        direction TB
+        leg_fork_txt["Pour faire l'action suivante, toutes les actions précédentes doivent être faites"]
+        shape_fork@{ shape: fork, label: "dddddd", forkWidth: 100 }
+        leg_fork_txt@{shape: text}
+    end
+    legend_difficulte ~~~ legend_fork
+  end
   subgraph s1["Travaux déjà réalisés"]
     n1["Installer VirtualBox"] --> n2["Créer une machine virtuelle sous Debian accessible en SSH"]
     n2 --> n3["Créer un cluster Docker Swarm"]
@@ -29,6 +42,8 @@ flowchart TD
     n15 --> n17["Vérifier que le cluster Docker Swarm n'utilise pas le réseau de management"]
     n14:::Facile
     n15:::Facile
+    n25 ~~~ n14
+    class n25 disable;
   end
   subgraph s6["IPAM"]
     n23@{shape: sm-circ }
@@ -50,7 +65,7 @@ flowchart TD
   s5 --> n24
   n24 --> n6["Configurer le bastion SSH pour utiliser le réseau de management"]
 
-
+  classDef disable display:none;
   classDef Peach stroke-width:1px, stroke-dasharray:none, stroke:#FBB35A, fill:#FFEFDB, color:#8F632D
   classDef Aqua stroke-width:1px, stroke-dasharray:none, stroke:#46EDC8, fill:#DEFFF8, color:#378E7A
   classDef Sky stroke-width:1px, stroke-dasharray:none, stroke:#374D7C, fill:#E2EBFF, color:#374D7C
