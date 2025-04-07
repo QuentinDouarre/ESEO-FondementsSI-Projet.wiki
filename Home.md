@@ -1,5 +1,5 @@
 ```mermaid
-%%{init: { 'logLevel': 'debug', 'theme': 'neutral' } }%%
+%%{init: { 'logLevel': 'debug', 'theme': 'neutral', "flowchart": { "curve": "linear" } } }%%
 flowchart TD
   subgraph legend["Légende"]
     subgraph legend_difficulte["Difficulté"]
@@ -37,6 +37,7 @@ flowchart TD
    end
   subgraph s4["Bastion SSH"]
     n12["Définir ce qu'est un bastion SSH"] --> n13["Installer un bastion SSH"]
+    class n12 Facile
   end
   subgraph s5["Sous-réseau de management"]
     n14["Définir un sous-réseau"] --> n15["Affecter le sous-réseau"]
@@ -61,16 +62,32 @@ flowchart TD
     n27 --> n28["Configurer le réseau pour utiliser le serveur DHCP"]
     class n26 Facile
   end
+  subgraph s8["Traefik"]
+    n29@{shape: sm-circ } --> n30["Page erreur 404"]
+    n32["1 chemin par site"]
+    n29 --> n33["Site web accessible en https"]
+  end
+  subgraph s9["Docker Swarm"]
+    n36@{shape: sm-circ}
+    n36 --> n31["Installer 2 applications web"]
+    n36 --> n34["Mise en place d'un healthcheck"]
+    n36 --> n35["Limitation des ressources disponibles"]
+  end
   s1 --> s2
   s2 --> s3
   s2 --> s4
   s2 --> s5
   s5 --> s6
   s2 --> s7
+  s1 --> s8
+  s1 --> s9
+
+  n31 --> n32
 
   s4 --> n24@{shape: fork }
   s5 --> n24
   n24 --> n6["Configurer le bastion SSH pour utiliser le réseau de management"]
+
 
   classDef disable display:none;
   classDef Peach stroke-width:1px, stroke-dasharray:none, stroke:#FBB35A, fill:#FFEFDB, color:#8F632D
