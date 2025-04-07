@@ -97,4 +97,18 @@ flowchart TD
   classDef Ash stroke-width:1px, stroke-dasharray:none, stroke:#999999, fill:#EEEEEE, color:#000000
   classDef Facile stroke-width:1px, stroke-dasharray:none, stroke:#254336, fill:#27654A, color:#FFFFFF
 
+  style legend fill:#fcfcfccc
+  style legend_difficulte fill:#fcfcfccc
+  style legend_fork fill:#fcfcfccc
+  style legend_start fill:#fcfcfccc
+  style s1 fill:#fcfcfccc
+  style s2 fill:#fcfcfccc
+  style s3 fill:#fcfcfccc
+  style s4 fill:#fcfcfccc
+  style s5 fill:#fcfcfccc
+  style s6 fill:#fcfcfccc
+  style s7 fill:#fcfcfccc
+  style s8 fill:#fcfcfccc
+  style s9 fill:#fcfcfccc
+
 ```
