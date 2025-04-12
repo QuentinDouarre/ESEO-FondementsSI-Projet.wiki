@@ -1,148 +1,72 @@
-```mermaid
-%%{init: { 'logLevel': 'debug', 'theme': 'neutral', "flowchart": { "curve": "linear" } }%%
-flowchart TD
-  subgraph legend["Légende"]
-    subgraph legend_difficulte["Difficulté"]
-        leg_facile["Facile"]:::Facile
-    end
-    subgraph legend_fork[" "]
-        direction TB
-        leg_fork_txt["Pour faire l'action suivante, toutes les actions précédentes doivent être faites"]
-        shape_fork@{ shape: fork }
-        leg_fork_txt@{shape: text}
-    end
-    subgraph legend_start[" "]
-        direction TB
-        leg_start_txt["Point de départ de la partie"]
-        shape_start@{shape: sm-circ }
-        leg_start_txt@{shape: text}
-    end
-    legend_difficulte ~~~ legend_fork
-    legend_fork ~~~ legend_start
-  end
-  subgraph s1["Travaux déjà réalisés"]
-    n1["Installer VirtualBox"]:::Facile --> n2["Créer une machine virtuelle sous Debian accessible en SSH"]:::Facile
-    n2 --> n3["Créer un cluster Docker Swarm"]:::Facile
-    n3 --> n4["Créer un serveur web"]:::Facile
-    n4 --> n5["Mettre en place un reverse proxy"]:::Facile
+<a href=".."><b>Accueil</b></a>
+<details><summary><b>Travaux déjà réalisés</b></summary>
+<ul>
+  <li><a href="../Installer-VirtualBox">Installer VirtualBox</a></li>
+  <li><a href="../Cr%C3%A9er-une-machine-virtuelle-sous-Debian-accessible-en-SSH">Créer une machine virtuelle sous Debian accessible en SSH</a></li>
+  <li><a href="../Cr%C3%A9er-un-cluster-Docker-Swarm">Créer un cluster Docker Swarm</a></li>
+  <li><a href="../Cr%C3%A9er-un-serveur-web">Créer un serveur web</a></li>
+  <li><a href="../Mettre-en-place-un-reverse-proxy">Mettre en place un reverse proxy</a></li>
+</ul>
+</details>
 
-    click n1 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-VirtualBox"
-    click n2 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-machine-virtuelle-sous-Debian-accessible-en-SSH"
-    click n3 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-cluster-Docker-Swarm"
-    click n4 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-serveur-web"
-    click n5 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-place-un-reverse-proxy"
-  end
-  subgraph s2["Sous-réseau"]
-    n8["Définir un sous-réseau"]:::Facile --> n9["Affecter le sous-réseau"]:::Facile
+<details><summary><b>Sous-réseau</b></summary>
+<ul>
+  <li><a href="../D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau">Définir un sous‐réseau</a></li>
+  <li><a href="../Affecter-le-sous%E2%80%90r%C3%A9seau">Affecter le sous‐réseau</a></li>
+</ul>
+</details>
 
-    click n8 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau"
-    click n9 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Affecter-le-sous%E2%80%90r%C3%A9seau"
-  end
-  subgraph s3["Firewall"]
-    n10["Créer une machine virtuelle pare-feu"] --> n11["Faire passer tout le trafic par le pare-feu"]
+<details><summary><b>Docker Swarm et Traefik</b></summary>
+<ul>
+  <li><a href="../Cr%C3%A9er-une-image-personnalis%C3%A9e">Créer une image personnalisée</a></li>
+  <li><a href="../Mise-en-place-d'un-healthcheck">Mise en place d'un healthcheck</a></li>
+  <li><a href="../Limitation-des-ressources-disponibles">Limitation des ressources disponibles</a></li>
+  <li><a href="../Ex%C3%A9cuter-2-applications-web">Exécuter 2 applications web</a></li>
+  <li><a href="../Page-erreur-404">Page erreur 404</a></li>
+  <li><a href="../Site-web-accessible-en-https">Site web accessible en https</a></li>
+  <li><a href="../Mettre-en-ligne-l'image-sur-Docker-Hub-et-l'ex%C3%A9cuter">Mettre en ligne l'image sur Docker Hub et l'exécuter</a></li>
+  <li><a href="../1-chemin-par-site">1 chemin par site</a></li>
+  <li><a href="../Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin">Image personnalisée accessible sur un 3e chemin</a></li>
+</ul>
+</details>
 
-    click n10 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-machine-virtuelle-pare%E2%80%90feu"
-    click n11 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Faire-passer-tout-le-trafic-par-le-pare%E2%80%90feu"
-   end
-  subgraph s4["Bastion SSH"]
-    n12["Définir ce qu'est un bastion SSH"]:::Facile --> n13["Installer un bastion SSH"]
+<details><summary><b>Sous-réseau de management</b></summary>
+<ul>
+  <li><a href="../D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau-de-management">Définir un sous‐réseau de management</a></li>
+  <li><a href="../Affecter-le-sous%E2%80%90r%C3%A9seau-de-management">Affecter le sous‐réseau de management</a></li>
+  <li><a href="../Autoriser-les-connexions-SSH-uniquement-sur-l'IP-de-management">Autoriser les connexions SSH uniquement sur l'IP de management</a></li>
+  <li><a href="../V%C3%A9rifier-que-le-cluster-Docker-Swarm-n'utilise-pas-le-r%C3%A9seau-de-management">Vérifier que le cluster Docker Swarm n'utilise pas le réseau de management</a></li>
+</ul>
+</details>
 
-    click n12 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9finir-ce-qu'est-un-bastion-SSH"
-    click n13 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-un-bastion-SSH"
-  end
-  subgraph s5["Sous-réseau de management"]
-    n14["Définir un sous-réseau"]:::Facile --> n15["Affecter le sous-réseau"]:::Facile
-    n15 --> n16["Autoriser les connexions SSH uniquement sur l'IP de management"]
-    n15 --> n17["Vérifier que le cluster Docker Swarm n'utilise pas le réseau de management"]
-    n25:::disable ~~~ n14
+<details><summary><b>IPAM</b></summary>
+<ul>
+  <li><a href="../Installer-un-outil-IPAM">Installer un outil IPAM</a></li>
+  <li><a href="../D%C3%A9sactiver-le-DHCP-sur-tous-les-r%C3%A9seaux">Désactiver le DHCP sur tous les réseaux</a></li>
+  <li><a href="../Affecter-une-IP-fixe-%C3%A0-chaque-machine-virtuelle-pour-chaque-r%C3%A9seau">Affecter une IP fixe à chaque machine virtuelle pour chaque réseau</a></li>
+  <li><a href="../Remplir-l'IPAM">Remplir l'IPAM</a></li>
+</ul>
+</details>
 
-    click n14 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau-de-management"
-    click n15 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Affecter-le-sous%E2%80%90r%C3%A9seau-de-management"
-    click n16 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Autoriser-les-connexions-SSH-uniquement-sur-l'IP-de-management"
-    click n17 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/V%C3%A9rifier-que-le-cluster-Docker-Swarm-n'utilise-pas-le-r%C3%A9seau-de-management"
-  end
-  subgraph s6["IPAM"]
-    n23@{shape: sm-circ }
-    n23 --> n18["Désactiver le DHCP sur tous les réseaux"] 
-    n23 --> n19["Installer un outil IPAM"]
-    n18["Désactiver le DHCP sur le réseau de management"] --> n20["Affecter une IP fixe à chaque machine virtuelle pour chaque réseau"]
-    n21["Remplir l'IPAM"]
-    n19 --> n22@{ shape: fork }
-    n20["Affecter une IP fixe à chaque machine virtuelle pour le réseau de management"] --> n22
-    n22 --> n21
+<details><summary><b>Firewall</b></summary>
+<ul>
+  <li><a href="../Cr%C3%A9er-une-machine-virtuelle-pare%E2%80%90feu">Créer une machine virtuelle pare‐feu</a></li>
+  <li><a href="../Faire-passer-tout-le-trafic-par-le-pare%E2%80%90feu">Faire passer tout le trafic par le pare‐feu</a></li>
+</ul>
+</details>
 
-    click n18 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9sactiver-le-DHCP-sur-tous-les-r%C3%A9seaux"
-    click n19 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-un-outil-IPAM"
-    click n20 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Affecter-une-IP-fixe-%C3%A0-chaque-machine-virtuelle-pour-chaque-r%C3%A9seau"
-    click n21 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Remplir-l'IPAM"
-  end
-  subgraph s7["DHCP réseau de service"]
-    n26["Créer une nouvelle machine virtuelle avec une IP fixe"]:::Facile --> n27["Installer et configurer un serveur DHCP"]
-    n27 --> n28["Configurer le réseau pour utiliser le serveur DHCP"]
+<details><summary><b>DHCP réseau de service</b></summary>
+<ul>
+  <li><a href="../Cr%C3%A9er-une-nouvelle-machine-virtuelle-avec-une-IP-fixe">Créer une nouvelle machine virtuelle avec une IP fixe</a></li>
+  <li><a href="../Installer-et-configurer-un-serveur-DHCP">Installer et configurer un serveur DHCP</a></li>
+  <li><a href="../Configurer-le-r%C3%A9seau-pour-utiliser-le-serveur-DHCP">Configurer le réseau pour utiliser le serveur DHCP</a></li>
+</ul>
+</details>
 
-    click n26 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-nouvelle-machine-virtuelle-avec-une-IP-fixe"
-    click n27 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-et-configurer-un-serveur-DHCP"
-    click n28 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Configurer-le-r%C3%A9seau-pour-utiliser-le-serveur-DHCP"
-  end
-  subgraph s8["Docker Swarm et Traefik"]
-    n36@{shape: sm-circ}
-    n36 --> n31["Exécuter 2 applications web"]
-    n36 --> n34["Mise en place d'un healthcheck"]
-    n36 --> n35["Limitation des ressources disponibles"]
-    n36 --> n37["Créer une image personnalisée"]
-    n37 --> n38["Mettre en ligne l'image sur Docker Hub et l'exécuter"]
-    n38 --> n39@{shape: fork}
-    n32 --> n39
-    n39 --> n40["Image personnalisée accessible sur un 3e chemin"]
-    
-    n36 --> n30["Page erreur 404"]
-    n31 --> n32["1 chemin par site"]
-    n36 --> n33["Site web accessible en https"]
-
-    click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
-    click n34 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mise-en-place-d'un-healthcheck"
-    click n35 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Limitation-des-ressources-disponibles"
-    click n37 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-image-personnalis%C3%A9e"
-    click n38 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-ligne-l'image-sur-Docker-Hub-et-l'ex%C3%A9cuter"
-    click n40 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin"
-    click n30 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Page-erreur-404"
-    click n32 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/1-chemin-par-site"
-    click n33 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Site-web-accessible-en-https"
-
-  end
-  s1 --> s2
-  s2 --> s3
-  s2 --> s4
-  s2 --> s5
-  s5 --> s6
-  s2 --> s7
-  s1 --> s8
-
-  s4 --> n24@{shape: fork }
-  s5 --> n24
-  n24 --> n6["Configurer le bastion SSH pour utiliser le réseau de management"]
-
-  click n6 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Configurer-le-bastion-SSH-pour-utiliser-le-r%C3%A9seau-de-management"
-
-  classDef disable display:none;
-  classDef Peach stroke-width:1px, stroke-dasharray:none, stroke:#FBB35A, fill:#FFEFDB, color:#8F632D, text-decoration-color: #FFEFDB;
-  classDef Aqua stroke-width:1px, stroke-dasharray:none, stroke:#46EDC8, fill:#DEFFF8, color:#378E7A, text-decoration-color: #DEFFF8;
-  classDef Sky stroke-width:1px, stroke-dasharray:none, stroke:#374D7C, fill:#E2EBFF, color:#374D7C, text-decoration-color: #E2EBFF;
-  classDef Rose stroke-width:1px, stroke-dasharray:none, stroke:#FF5978, fill:#FFDFE5, color:#8E2236, text-decoration-color: #FFDFE5;
-  classDef Ash stroke-width:1px, stroke-dasharray:none, stroke:#999999, fill:#EEEEEE, color:#000000, text-decoration-color: #EEEEEE;
-  classDef Facile stroke-width:1px, stroke-dasharray:none, stroke:#254336, fill:#27654A, color:#FFFFFF, text-decoration-color: #27654A;
-
-  style legend fill:#fcfcfccc
-  style legend_difficulte fill:#fcfcfccc
-  style legend_fork fill:#fcfcfccc
-  style legend_start fill:#fcfcfccc
-  style s1 fill:#fcfcfccc
-  style s2 fill:#fcfcfccc
-  style s3 fill:#fcfcfccc
-  style s4 fill:#fcfcfccc
-  style s5 fill:#fcfcfccc
-  style s6 fill:#fcfcfccc
-  style s7 fill:#fcfcfccc
-  style s8 fill:#fcfcfccc
-
-```
+<details><summary><b>Bastion SSH</b></summary>
+<ul>
+  <li><a href="../D%C3%A9finir-ce-qu'est-un-bastion-SSH">Définir ce qu'est un bastion SSH</a></li>
+  <li><a href="../Installer-un-bastion-SSH">Installer un bastion SSH</a></li>
+  <li><a href="../Configurer-le-bastion-SSH-pour-utiliser-le-r%C3%A9seau-de-management">Configurer le bastion SSH pour utiliser le réseau de management</a></li>
+</ul>
+</details>
