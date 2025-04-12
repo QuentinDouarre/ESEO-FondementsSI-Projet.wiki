@@ -70,10 +70,19 @@ flowchart TD
     n19 --> n22@{ shape: fork }
     n20["Affecter une IP fixe à chaque machine virtuelle pour le réseau de management"] --> n22
     n22 --> n21
+
+    click n18 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9sactiver-le-DHCP-sur-tous-les-r%C3%A9seaux"
+    click n19 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-un-outil-IPAM"
+    click n20 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Affecter-une-IP-fixe-%C3%A0-chaque-machine-virtuelle-pour-chaque-r%C3%A9seau"
+    click n21 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Remplir-l'IPAM"
   end
   subgraph s7["DHCP réseau de service"]
     n26["Créer une nouvelle machine virtuelle avec une IP fixe"]:::Facile --> n27["Installer et configurer un serveur DHCP"]
     n27 --> n28["Configurer le réseau pour utiliser le serveur DHCP"]
+
+    click n26 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-nouvelle-machine-virtuelle-avec-une-IP-fixe"
+    click n27 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-et-configurer-un-serveur-DHCP"
+    click n28 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Configurer-le-r%C3%A9seau-pour-utiliser-le-serveur-DHCP"
   end
   subgraph s8["Docker Swarm et Traefik"]
     n36@{shape: sm-circ}
@@ -91,6 +100,14 @@ flowchart TD
     n36 --> n33["Site web accessible en https"]
 
     click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
+    click n34 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mise-en-place-d'un-healthcheck"
+    click n35 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Limitation-des-ressources-disponibles"
+    click n37 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-image-personnalis%C3%A9e"
+    click n38 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-ligne-l'image-sur-Docker-Hub-et-l'ex%C3%A9cuter"
+    click n40 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin"
+    click n30 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Page-erreur-404"
+    click n32 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/1-chemin-par-site"
+    click n33 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Site-web-accessible-en-https"
 
   end
   s1 --> s2
@@ -105,6 +122,7 @@ flowchart TD
   s5 --> n24
   n24 --> n6["Configurer le bastion SSH pour utiliser le réseau de management"]
 
+  click n6 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Configurer-le-bastion-SSH-pour-utiliser-le-r%C3%A9seau-de-management"
 
   classDef disable display:none;
   classDef Peach stroke-width:1px, stroke-dasharray:none, stroke:#FBB35A, fill:#FFEFDB, color:#8F632D, text-decoration-color: #FFEFDB;
