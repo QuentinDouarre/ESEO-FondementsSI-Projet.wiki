@@ -3,8 +3,7 @@
 flowchart TD
   subgraph legend["Légende"]
     subgraph legend_difficulte["Difficulté"]
-        leg_facile["Facile"]
-        class leg_facile Facile
+        leg_facile["Facile"]:::Facile
     end
     subgraph legend_fork[" "]
         direction TB
@@ -22,15 +21,15 @@ flowchart TD
     legend_fork ~~~ legend_start
   end
   subgraph s1["Travaux déjà réalisés"]
-    n1["Installer VirtualBox"] --> n2["Créer une machine virtuelle sous Debian accessible en SSH"]
-    n2 --> n3["Créer un cluster Docker Swarm"]
-    n3 --> n4["Créer un serveur web"]
-    n4 --> n5["Mettre en place un reverse proxy"]
-    class n1,n2,n3,n4,n5 Facile
+    n1["Installer VirtualBox"]:::Facile --> n2["Créer une machine virtuelle sous Debian accessible en SSH"]:::Facile
+    n2 --> n3["Créer un cluster Docker Swarm"]:::Facile
+    n3 --> n4["Créer un serveur web"]:::Facile
+    n4 --> n5["Mettre en place un reverse proxy"]:::Facile
+
+    click n1 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-VirtualBox"
   end
   subgraph s2["Sous-réseau"]
-    n8["Définir un sous-réseau"] --> n9["Affecter le sous-réseau"]
-    class n8,n9 Facile
+    n8["Définir un sous-réseau"]:::Facile --> n9["Affecter le sous-réseau"]:::Facile
   end
   subgraph s3["Firewall"]
     n10["Créer une machine virtuelle pare-feu"] --> n11["Faire passer tout le trafic par le pare-feu"]
@@ -40,11 +39,10 @@ flowchart TD
     class n12 Facile
   end
   subgraph s5["Sous-réseau de management"]
-    n14["Définir un sous-réseau"] --> n15["Affecter le sous-réseau"]
+    n14["Définir un sous-réseau"]:::Facile --> n15["Affecter le sous-réseau"]:::Facile
     n15 --> n16["Autoriser les connexions SSH uniquement sur l'IP de management"]
     n15 --> n17["Vérifier que le cluster Docker Swarm n'utilise pas le réseau de management"]
     n25 ~~~ n14
-    class n14,n15 Facile
     class n25 disable
   end
   subgraph s6["IPAM"]
@@ -58,9 +56,8 @@ flowchart TD
     n22 --> n21
   end
   subgraph s7["DHCP réseau de service"]
-    n26["Créer une nouvelle machine virtuelle avec une IP fixe"] --> n27["Installer et configurer un serveur DHCP"]
+    n26["Créer une nouvelle machine virtuelle avec une IP fixe"]:::Facile --> n27["Installer et configurer un serveur DHCP"]
     n27 --> n28["Configurer le réseau pour utiliser le serveur DHCP"]
-    class n26 Facile
   end
   subgraph s8["Docker Swarm et Traefik"]
     n36@{shape: sm-circ}
@@ -99,7 +96,7 @@ flowchart TD
   classDef Sky stroke-width:1px, stroke-dasharray:none, stroke:#374D7C, fill:#E2EBFF, color:#374D7C
   classDef Rose stroke-width:1px, stroke-dasharray:none, stroke:#FF5978, fill:#FFDFE5, color:#8E2236
   classDef Ash stroke-width:1px, stroke-dasharray:none, stroke:#999999, fill:#EEEEEE, color:#000000
-  classDef Facile stroke-width:1px, stroke-dasharray:none, stroke:#254336, fill:#27654A, color:#FFFFFF
+  classDef Facile stroke-width:1px, stroke-dasharray:none, stroke:#254336, fill:#27654A, color:#FFFFFF, color:blue
 
   style legend fill:#fcfcfccc
   style legend_difficulte fill:#fcfcfccc
