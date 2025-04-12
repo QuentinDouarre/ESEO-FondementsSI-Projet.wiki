@@ -1,7 +1,7 @@
 <a href=".."><b>Accueil</b></a>
 <details><summary><b>Travaux déjà réalisés</b></summary>
 <ul>
-  <li><a href="../Installer-VirtualBox">Installer VirtualBox</a></li>
+  <li><a href="./Installer-VirtualBox">Installer VirtualBox</a></li>
   <li><a href="../Cr%C3%A9er-une-machine-virtuelle-sous-Debian-accessible-en-SSH">Créer une machine virtuelle sous Debian accessible en SSH</a></li>
   <li><a href="../Cr%C3%A9er-un-cluster-Docker-Swarm">Créer un cluster Docker Swarm</a></li>
   <li><a href="../Cr%C3%A9er-un-serveur-web">Créer un serveur web</a></li>
