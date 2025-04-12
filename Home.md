@@ -77,7 +77,8 @@ flowchart TD
     n31 --> n32["1 chemin par site"]
     n36 --> n33["Site web accessible en https"]
 
-    click n31 https://google.fr
+    click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
+
   end
   s1 --> s2
   s2 --> s3
