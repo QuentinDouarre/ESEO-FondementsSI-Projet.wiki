@@ -77,6 +77,7 @@ flowchart TD
     n31 --> n32["1 chemin par site"]
     n36 --> n33["Site web accessible en https"]
 
+    click n31 https://google.fr
   end
   s1 --> s2
   s2 --> s3
