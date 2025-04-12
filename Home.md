@@ -1,5 +1,5 @@
 ```mermaid
-%%{init: { 'logLevel': 'debug', 'theme': 'neutral', "flowchart": { "curve": "linear" } } }%%
+%%{init: { 'logLevel': 'debug', 'theme': 'neutral', "flowchart": { "curve": "linear" } }%%
 flowchart TD
   subgraph legend["Légende"]
     subgraph legend_difficulte["Difficulté"]
@@ -62,16 +62,21 @@ flowchart TD
     n27 --> n28["Configurer le réseau pour utiliser le serveur DHCP"]
     class n26 Facile
   end
-  subgraph s8["Traefik"]
-    n29@{shape: sm-circ } --> n30["Page erreur 404"]
-    n32["1 chemin par site"]
-    n29 --> n33["Site web accessible en https"]
-  end
-  subgraph s9["Docker Swarm"]
+  subgraph s8["Docker Swarm et Traefik"]
     n36@{shape: sm-circ}
-    n36 --> n31["Installer 2 applications web"]
+    n36 --> n31["Exécuter 2 applications web"]
     n36 --> n34["Mise en place d'un healthcheck"]
     n36 --> n35["Limitation des ressources disponibles"]
+    n36 --> n37["Créer une image personnalisée"]
+    n37 --> n38["Mettre en ligne l'image sur Docker Hub et l'exécuter"]
+    n38 --> n39@{shape: fork}
+    n32 --> n39
+    n39 --> n40["Image personnalisée accessible sur un 3e chemin"]
+    
+    n36 --> n30["Page erreur 404"]
+    n31 --> n32["1 chemin par site"]
+    n36 --> n33["Site web accessible en https"]
+
   end
   s1 --> s2
   s2 --> s3
@@ -80,9 +85,6 @@ flowchart TD
   s5 --> s6
   s2 --> s7
   s1 --> s8
-  s1 --> s9
-
-  n31 --> n32
 
   s4 --> n24@{shape: fork }
   s5 --> n24
@@ -109,6 +111,5 @@ flowchart TD
   style s6 fill:#fcfcfccc
   style s7 fill:#fcfcfccc
   style s8 fill:#fcfcfccc
-  style s9 fill:#fcfcfccc
 
 ```
