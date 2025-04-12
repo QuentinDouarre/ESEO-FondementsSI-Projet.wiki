@@ -1,4 +1,4 @@
-<a href=".."><b>Accueil</b></a>
+<a href="./"><b>Accueil</b></a>
 <details><summary><b>Travaux déjà réalisés</b></summary>
 <ul>
   <li><a href="./Installer-VirtualBox">Installer VirtualBox</a></li>
