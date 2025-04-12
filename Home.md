@@ -34,20 +34,32 @@ flowchart TD
   end
   subgraph s2["Sous-réseau"]
     n8["Définir un sous-réseau"]:::Facile --> n9["Affecter le sous-réseau"]:::Facile
+
+    click n8 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau"
+    click n9 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Affecter-le-sous%E2%80%90r%C3%A9seau"
   end
   subgraph s3["Firewall"]
     n10["Créer une machine virtuelle pare-feu"] --> n11["Faire passer tout le trafic par le pare-feu"]
+
+    click n10 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-machine-virtuelle-pare%E2%80%90feu"
+    click n11 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Faire-passer-tout-le-trafic-par-le-pare%E2%80%90feu"
    end
   subgraph s4["Bastion SSH"]
-    n12["Définir ce qu'est un bastion SSH"] --> n13["Installer un bastion SSH"]
-    class n12 Facile
+    n12["Définir ce qu'est un bastion SSH"]:::Facile --> n13["Installer un bastion SSH"]
+
+    click n12 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9finir-ce-qu'est-un-bastion-SSH"
+    click n13 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-un-bastion-SSH"
   end
   subgraph s5["Sous-réseau de management"]
     n14["Définir un sous-réseau"]:::Facile --> n15["Affecter le sous-réseau"]:::Facile
     n15 --> n16["Autoriser les connexions SSH uniquement sur l'IP de management"]
     n15 --> n17["Vérifier que le cluster Docker Swarm n'utilise pas le réseau de management"]
-    n25 ~~~ n14
-    class n25 disable
+    n25:::disable ~~~ n14
+
+    click n14 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau-de-management"
+    click n15 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Affecter-le-sous%E2%80%90r%C3%A9seau-de-management"
+    click n16 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Autoriser-les-connexions-SSH-uniquement-sur-l'IP-de-management"
+    click n17 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/V%C3%A9rifier-que-le-cluster-Docker-Swarm-n'utilise-pas-le-r%C3%A9seau-de-management"
   end
   subgraph s6["IPAM"]
     n23@{shape: sm-circ }
