@@ -98,6 +98,7 @@ flowchart TD
     n36 --> n30["Page erreur 404"]
     n31 --> n32["1 chemin par site"]
     n36 --> n33["Site web accessible en https"]
+    n36 --> n41["Avoir 2 machines dans le cluster Swarm"]
 
     click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
     click n34 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mise-en-place-d'un-healthcheck"
@@ -108,6 +109,7 @@ flowchart TD
     click n30 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Page-erreur-404"
     click n32 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/1-chemin-par-site"
     click n33 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Site-web-accessible-en-https"
+    click n41 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Avoir-2-machines-dans-le-cluster-Swarm"
 
   end
   s1 --> s2
