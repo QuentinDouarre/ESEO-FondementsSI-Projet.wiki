@@ -1,6 +1,8 @@
 
 ***
 
+# Schéma du projet
+
 ```mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'neutral', "flowchart": { "curve": "linear" } }%%
 flowchart TD
