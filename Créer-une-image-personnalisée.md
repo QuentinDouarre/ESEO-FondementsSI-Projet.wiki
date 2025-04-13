@@ -2,7 +2,7 @@ A l'instar de votre travail lors de la séance 6, dans cette partie vous devez c
 
 > Tout comme Python, le langage Javascript est un langage interprété et non compilé. Il est donc nécessaire d'utiliser un programme externe appelé interpréteur pour exécuter le code.  
 
-Pour rappel la création des images Docker se fait grâce à un fichier `Dockerfile` et se construit grâce à la commande `docker build -t <NOM DE L'IMAGE> .`.  Vous aurez besoin des instructions `FROM`, `COPY`, `WORKDIR`, `RUN`, `EXPOSE` et `CMD`  
+Pour rappel la création des images Docker se fait grâce à un fichier Dockerfile et se construit grâce à la commande `docker build -t <NOM DE L'IMAGE> .`. Dans votre fichier Dockerfile, vous aurez besoin des instructions `FROM`, `COPY`, `WORKDIR`, `RUN`, `EXPOSE` et `CMD`  
 Durant l'écriture de votre fichier Dockerfile, dans l'instruction `FROM`, je vous conseille de vous baser sur l'image de Bitnami : https://hub.docker.com/r/bitnami/node/  
 L'installation des dépendances se fait grâce à la commande `npm install`
 
