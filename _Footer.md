@@ -12,13 +12,13 @@ flowchart TD
     end
     subgraph legend_fork[" "]
         direction TB
-        leg_fork_txt["Pour faire l'action suivante, toutes les actions précédentes doivent être faites"]
+        leg_fork_txt["Pour faire l'action suivante, toutes les actions précédentes doivent être faites"]:::BlackText
         shape_fork@{ shape: fork }
         leg_fork_txt@{shape: text}
     end
     subgraph legend_start[" "]
         direction TB
-        leg_start_txt["Point de départ de la partie"]
+        leg_start_txt["Point de départ de la partie"]:::BlackText
         shape_start@{shape: sm-circ }
         leg_start_txt@{shape: text}
     end
@@ -132,6 +132,7 @@ flowchart TD
   click n6 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Configurer-le-bastion-SSH-pour-utiliser-le-r%C3%A9seau-de-management"
 
   classDef disable display:none;
+  classDef BlackText color:#000000;
   classDef Peach stroke-width:1px, stroke-dasharray:none, stroke:#FBB35A, fill:#FFEFDB, color:#8F632D, text-decoration-color: #FFEFDB;
   classDef Aqua stroke-width:1px, stroke-dasharray:none, stroke:#46EDC8, fill:#DEFFF8, color:#378E7A, text-decoration-color: #DEFFF8;
   classDef Sky stroke-width:1px, stroke-dasharray:none, stroke:#374D7C, fill:#E2EBFF, color:#374D7C, text-decoration-color: #E2EBFF;
