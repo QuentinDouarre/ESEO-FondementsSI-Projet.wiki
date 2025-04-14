@@ -3,7 +3,7 @@ Plusieurs conteneurs peuvent s'exécuter sur la même machine virtuelle, si un c
 
 Dans votre fichier docker-compose.yml, faites en sorte que le conteneur exécutant nginx ne puisse prendre que 256Mo de RAM au maximum.
 
-Documentation de Docker : [https://docs.docker.com/reference/compose-file/services/](https://docs.docker.com/reference/compose-file/services/)
+Documentation de Docker : [https://docs.docker.com/reference/compose-file/services/](https://docs.docker.com/reference/compose-file/services/)  
 Article présentant la mise en place de la limitation des ressources disponibles : [https://www.baeldung.com/ops/docker-memory-limit](https://www.baeldung.com/ops/docker-memory-limit)
 
 Pour vérifier que votre limitation fonctionne correctement, vous pouvez utiliser la commande suivante pour simuler l'utilisation de plus en plus grande de la mémoire :  
