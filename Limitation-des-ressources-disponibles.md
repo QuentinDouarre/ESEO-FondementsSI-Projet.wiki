@@ -1,7 +1,7 @@
 Plusieurs conteneurs peuvent s'exécuter sur la même machine virtuelle, si un conteneur utilise une très grande quantité de mémoire RAM de façon constante alors les autres conteneurs risquent de tomber en erreur faute de mémoire suffisante. Pour pallier ce problème, Docker permet de limiter la quantité de ressources disponibles à un conteneur (autant sur l'aspect RAM que processeur).
 > Docker s'appuie sur une fonctionnalité native de Linux appelé les controls group, il est tout à fait possible de réaliser cette limitation en dehors de Docker
 
-Dans votre fichier docker-compose.yml, faites en sorte que le conteneur exécutant nginx ne puisse prendre que 512Mo de RAM au maximum.
+Dans votre fichier docker-compose.yml, faites en sorte que le conteneur exécutant nginx ne puisse prendre que 256Mo de RAM au maximum.
 
 Documentation de Docker : [https://docs.docker.com/reference/compose-file/services/](https://docs.docker.com/reference/compose-file/services/)
 Article présentant la mise en place de la limitation des ressources disponibles : [https://www.baeldung.com/ops/docker-memory-limit](https://www.baeldung.com/ops/docker-memory-limit)
