@@ -1,0 +1,1 @@
+Plusieurs conteneurs peuvent s'exécuter sur la même machine virtuelle,
