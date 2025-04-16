@@ -4,6 +4,8 @@ Pour ce projet, inspirez-vous du fichier docker-compose.yml que vous avez constr
 - Nginx
   - Image provenant de Bitnami [https://hub.docker.com/r/bitnami/nginx](https://hub.docker.com/r/bitnami/nginx) 
   - Redirection du port d'écoute du conteneur sur le port 8081 de la machine virtuelle
+  - Le service se nomme web-nginx
 - Apache httpd
   - Image provenant de Bitnami [https://hub.docker.com/r/bitnami/apache](https://hub.docker.com/r/bitnami/apache)
   - Redirection du port d'écoute du conteneur sur le port 8082 de la machine virtuelle
+  - Le service se nomme web-httpd
