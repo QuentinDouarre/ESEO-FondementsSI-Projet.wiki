@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Exécuter-2-applications-web.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "Exécuter-2-applications-web"
             }
           }
         ]
@@ -145,6 +145,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "mermaid-tools:Open Mermaid Toolbar": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -156,7 +157,14 @@
   },
   "active": "f671b725a441e42b",
   "lastOpenFiles": [
+    "Créer-une-image-personnalisée-par-application-web.md",
+    "/Créer-une-image-personnalisée-par-application-web.md",
+    "/_Sidebar.md",
+    "/_Footer.md",
+    "/Page-erreur-404.md",
+    "/Exécuter-2-applications-web.md",
     "_Footer.md",
+    "_Sidebar.md",
     "Limitation-des-ressources-disponibles.md",
     "/Limitation-des-ressources-disponibles.md"
   ]
