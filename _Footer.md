@@ -104,6 +104,7 @@ flowchart TD
     n31 --> n32["1 chemin par site"]
     n36 --> n33["Site web accessible en https"]
     n36 --> n41["Avoir 2 machines dans le cluster Swarm"]
+    n31 --> n42["Créer une image personnalisée par application web"]
 
     click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
     click n34 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mise-en-place-d'un-healthcheck"
@@ -115,7 +116,7 @@ flowchart TD
     click n32 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/1-chemin-par-site"
     click n33 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Site-web-accessible-en-https"
     click n41 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Avoir-2-machines-dans-le-cluster-Swarm"
-
+    click n42 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-image-personnalis%C3%A9e-par-application-web"
   end
   s1 --> s2
   s2 --> s3
