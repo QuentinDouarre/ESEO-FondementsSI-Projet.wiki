@@ -7,3 +7,5 @@ Créez une nouvelle machine virtuelle avec Docker puis ajoutez la au cluster.
 Documentation de Docker pour ajouter un nœud au cluster : https://docs.docker.com/engine/swarm/swarm-tutorial/add-nodes/  
 Pour créer un token : `docker swarm join-token manager`  
 Documentation de Docker sur le raft consensus : https://docs.docker.com/engine/swarm/raft/
+
+N'oubliez pas de vous connecter à votre compte Docker depuis cette nouvelle machine grâce à la commande `docker login`
