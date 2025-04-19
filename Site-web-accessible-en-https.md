@@ -1,1 +1,10 @@
-.
+Comme vous le savez sûrement déjà, il est important de sécuriser l'échange de données entre 2 systèmes grâce au chiffrement. Pour cela, la méthode utilisée dans le cadre d'un site web est le passage du protocole HTTP au protocole HTTP**S**.
+
+Le protocole HTTPS nécessite un certificat signé par une autorité de certification pour fonctionner. Je ne détaillerai pas ici les mécanismes mis en jeu dans la création du canal sécurisé, nous en avons déjà parlé durant une séance précédente (si vous souhaitez plus d'informations, vous pouvez vous reférer à ce [lien](TODO))
+
+L'autorité de certificat proposant de signer des certificats gratuitement est [Let's Encrypt](TODO). 
+Dans notre cas, nous ne pouvons pas utiliser Let's Encrypt car nos sites ne sont pas accessible depuis internet. Nous allons nous baser sur [Traefik.me](https://traefik.me/) qui a des entrées DNS vers des IP locales.
+
+Dans votre fichier docker-compose.yml, faites en sorte que le service traefik expose le port 443 (port par défaut du HTTPS) et ajoutez les labels nécessaires au service traefik.
+
+Pour vous aider, vous pouvez utiliser de la documentation de Traefik ainsi que de cet article de blog : [https://yoandev.co/du-https-en-local-avec-docker-traefik-traefik-me-et-lets-encrypt#mise-en-place-de-traefik](https://yoandev.co/du-https-en-local-avec-docker-traefik-traefik-me-et-lets-encrypt#mise-en-place-de-traefik)
