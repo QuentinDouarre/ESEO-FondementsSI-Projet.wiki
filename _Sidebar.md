@@ -25,6 +25,7 @@
   <li><a href="./Cr%C3%A9er-une-image-personnalis%C3%A9e-par-application-web">Créer une image personnalisée par application web</a></li>
   <li><a href="./Page-erreur-404">Page erreur 404</a></li>
   <li><a href="./Site-web-accessible-en-https">Site web accessible en https</a></li>
+  <li><a href="./Cr%C3%A9er-une-redirection-http-vers-https">Créer une redirection http vers https</a></li>
   <li><a href="./Mettre-en-ligne-l'image-sur-Docker-Hub-et-l'ex%C3%A9cuter">Mettre en ligne l'image sur Docker Hub et l'exécuter</a></li>
   <li><a href="./1-chemin-par-site">1 chemin par site</a></li>
   <li><a href="./Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin">Image personnalisée accessible sur un 3e chemin</a></li>
