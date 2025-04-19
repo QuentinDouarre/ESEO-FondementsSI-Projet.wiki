@@ -1,1 +1,1 @@
-.
+Dans votre fichier docker-compose.yml, créez un service web-node qui exécute un conteneur basé sur l'image que vous venez d'uploader sur le Docker Hub. Ce nouveau service doit être accessible sur les chemins commençant par `/node/`
