@@ -144,9 +144,9 @@ flowchart TD
   classDef Facile stroke-width:1px, stroke-dasharray:none, stroke:#254336, fill:#27654A, color:#FFFFFF, text-decoration-color: #27654A;
 
   style legend fill:#fcfcfccc, color:#000000
-  style legend_difficulte fill:#fcfcfccc, color:#000000
-  style legend_fork fill:#fcfcfccc, color:#000000
-  style legend_start fill:#fcfcfccc, color:#000000
+  style legend_difficulte fill:#fcfcfc40, color:#000000
+  style legend_fork fill:#fcfcfc40, color:#000000
+  style legend_start fill:#fcfcfc40, color:#000000
   style s1 fill:#fcfcfccc, color:#000000
   style s2 fill:#fcfcfccc, color:#000000
   style s3 fill:#fcfcfccc, color:#000000
