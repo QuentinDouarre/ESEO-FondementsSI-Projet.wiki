@@ -2,4 +2,5 @@ Vos 2 applications web sont exposées sur des ports distincts pourtant lorsque v
 
 Dans votre fichier docker-compose.yml, supprimer l'exposition des ports puis ajoutez des labels à vos services pour qu'ils soient accessibles sur un chemin distinct.  
 Le service web-nginx doit être accessible sur les chemins commençants par `/nginx/` et le service web-httpd sur les chemins commençants par `/httpd/`.  
+
 Documentation de Traefik : https://doc.traefik.io/traefik/routing/routers/#path-pathprefix-and-pathregexp  
