@@ -1,1 +1,8 @@
-.
+Grâce au réseau calculé dans la section précédente, il est maintenant possible d'affecter à votre (ou vos) machine(s) virtuelle(s) une adresse IP dans le réseau.
+
+Dans VirtualBox et la partie Outils, créez un nouveau réseau de type `NAT Networks` et aillant l'IPv4 calculé précédemment. Laissez le DHCP activé et n'activez pas l'IPv6.  
+
+Dans VirtualBox, changez la configuration de votre (ou vos) machine(s) virtuelle(s) pour une interface réseau de type "NAT Network" puis redémarrez votre (ou vos) machine(s) virtuelle(s).
+
+La redirection de port ne fonctionnera plus à cause du changement de réseau. Il faut les recréer dans la partie Outils en précisant l'adresse IP affectée à la machine virtuelle (commande `ifconfig` du package `net-tools`). Il est possible que la redirection de port nécessite un redémarrage de votre PC pour fonctionner correctement.
+
