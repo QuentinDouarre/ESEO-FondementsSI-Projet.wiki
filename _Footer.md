@@ -82,9 +82,11 @@ flowchart TD
     click n21 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Remplir-l'IPAM"
   end
   subgraph s7["DHCP réseau de service"]
+    n44["Expliquer ce qu'est le DHCP"] --> n26
     n26["Créer une nouvelle machine virtuelle avec une IP fixe"]:::Facile --> n27["Installer et configurer un serveur DHCP"]
     n27 --> n28["Configurer le réseau pour utiliser le serveur DHCP"]
 
+    click n44 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Expliquer-ce-qu'est-le-DHCP"
     click n26 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-nouvelle-machine-virtuelle-avec-une-IP-fixe"
     click n27 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-et-configurer-un-serveur-DHCP"
     click n28 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Configurer-le-r%C3%A9seau-pour-utiliser-le-serveur-DHCP"
