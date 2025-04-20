@@ -30,6 +30,7 @@
   <li><a href="./1-chemin-par-site">1 chemin par site</a></li>
   <li><a href="./Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin">Image personnalisée accessible sur un 3e chemin</a></li>
   <li><a href="./Avoir-2-machines-dans-le-cluster-Swarm">Avoir 2 machines dans le cluster Swarm</a></li>
+  <li><a href="./Tester-la-bascule-des-services-Swarm">Tester la bascule des services Swarm</a></li>
 </ul>
 </details>
 
