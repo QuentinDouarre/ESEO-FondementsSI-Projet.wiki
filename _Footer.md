@@ -37,7 +37,7 @@ flowchart TD
     click n4 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-serveur-web"
     click n5 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-place-un-reverse-proxy"
   end
-  subgraph s2["Sous-réseau"]
+  subgraph s2["Sous-réseau de service"]
     n8["Définir un sous-réseau"]:::Facile --> n9["Affecter le sous-réseau"]:::Facile
 
     click n8 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau"
