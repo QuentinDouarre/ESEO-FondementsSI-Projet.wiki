@@ -1,1 +1,3 @@
-.
+Sur VirtualBox, créez une machine virtuelle puis affectez une adresse IP fixe dans ses fichiers de configuration. L'adresse IP doit être comprise dans les adresses du réseau de service et ne pas déjà être attribuée à une autre machine virtuelle (vous pouvez fixer l'adresse IP obtenu grâce au DHCP pour cette machine virtuelle).
+
+Si vous avez déjà réalisé les tâches concernant le réseau de management, n'oubliez pas de lui affecter une interface réseau dans le réseau de management.
