@@ -8,4 +8,4 @@ La redirection de port ne fonctionnera plus à cause du changement de réseau. I
 
 Vérifiez que votre (ou vos) machine(s) virtuelle(s) utilisent bien votre nouveau réseau concernant le cluster Docker Swarm grâce à la commande `docker node inspect self --format '{{ .Status.Addr  }}'`. Si ce n'est pas le cas, il est conseillé de détruire le cluster puis de le recréer (`docker swarm leave` puis `docker swarm init`)
 
-Ce réseau sera appelé "réseau de service" à partir de maintenant
+Ce réseau sera appelé "réseau de service" à partir de maintenant.
