@@ -60,6 +60,7 @@
 
 <details><summary><b>DHCP réseau de service</b></summary>
 <ul>
+  <li><a href="./Expliquer-ce-qu'est-le-DHCP">Expliquer ce qu'est le DHCP</a></li>
   <li><a href="./Cr%C3%A9er-une-nouvelle-machine-virtuelle-avec-une-IP-fixe">Créer une nouvelle machine virtuelle avec une IP fixe</a></li>
   <li><a href="./Installer-et-configurer-un-serveur-DHCP">Installer et configurer un serveur DHCP</a></li>
   <li><a href="./Configurer-le-r%C3%A9seau-pour-utiliser-le-serveur-DHCP">Configurer le réseau pour utiliser le serveur DHCP</a></li>
