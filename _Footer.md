@@ -107,6 +107,7 @@ flowchart TD
     n36 --> n33["Site web accessible en https"]
     n33 --> n43["Créer une redirection http vers https"]
     n36 --> n41["Avoir 2 machines dans le cluster Swarm"]
+    n41 --> n45["Tester la bascule des services Swarm"]
     n31 --> n42["Créer une image personnalisée par application web"]
 
     click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
@@ -121,6 +122,7 @@ flowchart TD
     click n41 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Avoir-2-machines-dans-le-cluster-Swarm"
     click n42 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-image-personnalis%C3%A9e-par-application-web"
     click n43 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-redirection-http-vers-https"
+    click n45 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Tester-la-bascule-des-services-Swarm"
   end
   s1 --> s2
   s2 --> s3
