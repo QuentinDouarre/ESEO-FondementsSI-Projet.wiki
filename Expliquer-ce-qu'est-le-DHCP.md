@@ -1,1 +1,1 @@
-Expliquez ce qu'est le DHCP
+Tout est dans le titre.
