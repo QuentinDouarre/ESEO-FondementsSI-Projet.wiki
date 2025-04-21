@@ -47,7 +47,7 @@
 <details><summary><b>IPAM</b></summary>
 <ul>
   <li><a href="./Installer-un-outil-IPAM">Installer un outil IPAM</a></li>
-  <li><a href="./D%C3%A9sactiver-le-DHCP-sur-tous-les-r%C3%A9seaux">Désactiver le DHCP sur tous les réseaux</a></li>
+  <li><a href="./D%C3%A9sactiver-le-DHCP-sur-le-r%C3%A9seau-de-management">Désactiver le DHCP sur le réseau de management</a></li>
   <li><a href="./Affecter-une-IP-fixe-%C3%A0-chaque-machine-virtuelle-pour-chaque-r%C3%A9seau">Affecter une IP fixe à chaque machine virtuelle pour chaque réseau</a></li>
   <li><a href="./Remplir-l'IPAM">Remplir l'IPAM</a></li>
 </ul>
