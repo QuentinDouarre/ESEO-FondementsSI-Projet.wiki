@@ -8,7 +8,7 @@ La collaboration entre élèves est autorisée, mais le simple copier-coller est
 
 À la fin de chaque page, vous trouverez un schéma interactif avec des éléments cliquables et un code couleur indiquant le niveau de difficulté (voir la légende).
 
-## Rendu : 
+## Rendu
 
 À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) et mettant l'accent sur les difficultés rencontrées. Vous devez aussi me remettre un export de toutes vos machines virtuelles.
 
