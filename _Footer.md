@@ -31,11 +31,11 @@ flowchart TD
     n3 --> n4["Créer un serveur web"]:::Facile
     n4 --> n5["Mettre en place un reverse proxy"]:::Facile
 
-    click n1 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-VirtualBox"
-    click n2 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-machine-virtuelle-sous-Debian-accessible-en-SSH"
-    click n3 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-cluster-Docker-Swarm"
-    click n4 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-serveur-web"
-    click n5 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-place-un-reverse-proxy"
+    %%click n1 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-VirtualBox"
+    %%click n2 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-machine-virtuelle-sous-Debian-accessible-en-SSH"
+    %%click n3 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-cluster-Docker-Swarm"
+    %%click n4 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-serveur-web"
+    %%click n5 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-place-un-reverse-proxy"
   end
   subgraph s2["Sous-réseau de service"]
     n8["Définir un sous-réseau"]:::Facile --> n9["Affecter le sous-réseau"]:::Facile
