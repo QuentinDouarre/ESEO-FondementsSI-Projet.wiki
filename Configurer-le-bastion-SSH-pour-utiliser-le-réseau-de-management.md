@@ -1,1 +1,1 @@
-Si ce n'est pas déjà le cas, configurez votre bastion SSH pour n'utiliser que des adresses IP du réseau de management
+Si ce n'est pas déjà le cas, configurez votre bastion SSH pour n'utiliser que des adresses IP du réseau de management.
