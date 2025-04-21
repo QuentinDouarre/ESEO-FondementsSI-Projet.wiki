@@ -1,4 +1,5 @@
 <a href="./"><b>Accueil</b></a>
+<!--
 <details><summary><b>Travaux déjà réalisés</b></summary>
 <ul>
   <li><a href="./Installer-VirtualBox">Installer VirtualBox</a></li>
@@ -8,7 +9,7 @@
   <li><a href="./Mettre-en-place-un-reverse-proxy">Mettre en place un reverse proxy</a></li>
 </ul>
 </details>
-
+-->
 <details><summary><b>Sous-réseau</b></summary>
 <ul>
   <li><a href="./D%C3%A9finir-un-sous%E2%80%90r%C3%A9seau">Définir un sous‐réseau</a></li>
