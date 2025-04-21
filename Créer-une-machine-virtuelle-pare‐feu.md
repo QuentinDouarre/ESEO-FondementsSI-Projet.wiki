@@ -3,3 +3,5 @@ Un firewall (pare-feu) est un dispositif de sécurité réseau qui contrôle le 
 Il existe de nombreux outils de pare-feu (physique ou logiciel) mais le pare-feu logiciel gratuit le plus utilisé est [PfSense](https://www.pfsense.org) qui est basé sur FreeBSD.
 
 Créez une nouvelle machine virtuelle qui servira de pare-feu à partir du tutoriel suivant : https://www.youtube.com/watch?v=NzVDjNqchoc
+
+Téléchargement du fichier ISO pour créer la machine virtuelle : https://www.swisstransfer.com/d/43a189d9-9508-478d-914f-1524644bc469
