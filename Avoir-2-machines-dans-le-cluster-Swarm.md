@@ -1,5 +1,5 @@
 > [!WARNING]  
-> Il se peut que vous n'ayez pas assez de RAM pour réaliser cette tâche, si tel est le cas ne réalisez pas cette tâche.
+> Il se peut que vous n'ayez pas assez de RAM sur votre PC pour réaliser cette tâche, si tel est le cas ne réalisez pas cette tâche.
 
 Le principe d'un cluster est d'avoir plusieurs machines qui travaillent dans un même but. Lorsqu'une machine d'un cluster Docker Swarm se coupe (volontairement ou non) alors les autres machines reprennent l'ensemble des conteneurs qui s'exécutaient sur la machine éteinte.
 
