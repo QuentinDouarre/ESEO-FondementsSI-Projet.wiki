@@ -1,3 +1,6 @@
+> [!WARNING]  
+> Il se peut que vous n'ayez pas assez de RAM sur votre PC pour réaliser cette tâche, si tel est le cas ne réalisez pas cette tâche.
+
 Un firewall (pare-feu) est un dispositif de sécurité réseau qui contrôle le trafic entrant et sortant selon des règles définies. Il protège contre les accès non autorisés, les cyberattaques et préserve l'intégrité des données en filtrant les connexions suspectes.
 
 Il existe de nombreux outils de pare-feu (physique ou logiciel) mais le pare-feu logiciel gratuit le plus utilisé est [PfSense](https://www.pfsense.org) qui est basé sur FreeBSD.
