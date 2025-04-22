@@ -1,5 +1,7 @@
-Plusieurs conteneurs peuvent s'exécuter sur la même machine virtuelle. Si un conteneur utilise une très grande quantité de mémoire RAM de façon constante alors les autres conteneurs risquent de tomber en erreur faute de mémoire suffisante. Pour pallier ce problème, Docker permet de limiter la quantité de ressources disponibles à un conteneur (autant sur l'aspect RAM que processeur).
+> [!NOTE]  
 > Docker s'appuie sur une fonctionnalité native de Linux appelée les controls group. Il est tout à fait possible de réaliser cette limitation en dehors de Docker
+
+Plusieurs conteneurs peuvent s'exécuter sur la même machine virtuelle. Si un conteneur utilise une très grande quantité de mémoire RAM de façon constante alors les autres conteneurs risquent de tomber en erreur faute de mémoire suffisante. Pour pallier ce problème, Docker permet de limiter la quantité de ressources disponibles à un conteneur (autant sur l'aspect RAM que processeur).
 
 Dans votre fichier docker-compose.yml, faites en sorte que le conteneur exécutant nginx ne puisse prendre que 128 Mo de RAM au maximum.
 
