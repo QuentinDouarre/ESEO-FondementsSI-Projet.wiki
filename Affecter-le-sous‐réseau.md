@@ -1,6 +1,6 @@
 Grâce au réseau calculé dans la section précédente, il est maintenant possible d'affecter à votre (ou vos) machine(s) virtuelle(s) une adresse IP dans le réseau.
 
-Dans VirtualBox et la partie Outils, créez un nouveau réseau de type `NAT Networks` et aillant l'IPv4 calculé précédemment. Laissez le DHCP activé et n'activez pas l'IPv6.  
+Dans VirtualBox et la partie Outils, créez un nouveau réseau de type `NAT Networks` et aillant l'IPv4 calculée précédemment. Laissez le DHCP activé et n'activez pas l'IPv6.  
 
 Dans VirtualBox, changez la configuration de votre (ou vos) machine(s) virtuelle(s) pour une interface réseau de type "NAT Network" puis redémarrez votre (ou vos) machine(s) virtuelle(s).
 
