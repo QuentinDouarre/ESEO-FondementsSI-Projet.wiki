@@ -1,6 +1,6 @@
 Le principe du healthcheck est de vérifier à intervalles réguliers si le programme exécuté dans le conteneur fonctionne correctement ou non. Cette vérification permet de déclencher des actions comme le redémarrage automatique du conteneur en cas de défaillance.
 
-Dans votre fichier docker-compose.yml, ajoutez une notion d'healthcheck à votre conteneur exécutant nginx pour exécuter une commande curl toutes les minutes et redémarrant le service après 3 vérifications en erreur.
+Dans votre fichier docker-compose.yml, ajoutez une notion d'healthcheck à votre conteneur exécutant nginx pour exécuter une commande `curl` toutes les minutes et redémarrant le service après 3 vérifications en erreur.
 
 Comme toujours, vous trouverez toutes les informations nécessaires dans la documentation de Docker : [https://docs.docker.com/reference/compose-file/services/](https://docs.docker.com/reference/compose-file/services/)  
 Vous pouvez aussi vous référer à cet article : [https://www.warp.dev/terminus/docker-compose-health-check](https://www.warp.dev/terminus/docker-compose-health-check)  
