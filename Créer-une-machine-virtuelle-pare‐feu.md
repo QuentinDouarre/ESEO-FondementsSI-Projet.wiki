@@ -7,4 +7,4 @@ Il existe de nombreux outils de pare-feu (physique ou logiciel) mais le pare-feu
 
 Créez une nouvelle machine virtuelle qui servira de pare-feu à partir du tutoriel suivant : https://www.youtube.com/watch?v=NzVDjNqchoc
 
-Téléchargement du fichier ISO pour créer la machine virtuelle : https://www.swisstransfer.com/d/43a189d9-9508-478d-914f-1524644bc469
+Téléchargement du fichier ISO pour créer la machine virtuelle (si le lien expire, envoyez un mail) : https://www.swisstransfer.com/d/43a189d9-9508-478d-914f-1524644bc469
