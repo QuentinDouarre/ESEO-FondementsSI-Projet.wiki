@@ -10,7 +10,7 @@ La collaboration entre élèves est autorisée, mais le simple copier-coller est
 
 ## Rendu
 
-À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) et mettant l'accent sur les difficultés rencontrées. Vous devez aussi me remettre un export de toutes vos machines virtuelles.
+À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) en mettant l'accent sur les difficultés rencontrées. Vous devez aussi me remettre un export de toutes vos machines virtuelles.
 
 Une séance de présentation est prévue le 4 juin, durant laquelle vous exposerez votre travail à l'aide d'un diaporama.
 
