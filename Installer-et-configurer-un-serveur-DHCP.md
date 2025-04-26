@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
+
 Installez et configurez un serveur DHCP sur la machine virtuelle que vous venez de créer.
 
 Vous pouvez vous baser sur ce tutoriel : https://www.it-connect.fr/linux-installer-et-configurer-un-serveur-dhcp-kea-sur-debian/
