@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
+
 Grâce au réseau calculé dans la section précédente, il est maintenant possible d'affecter à votre (ou vos) machine(s) virtuelle(s) une adresse IP dans le réseau.
 
 Dans VirtualBox et la partie Outils, créez un nouveau réseau de type `NAT Networks` et ayant l'IPv4 calculée précédemment. Laissez le DHCP activé et n'activez pas l'IPv6.  
