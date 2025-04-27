@@ -8,3 +8,5 @@ Dans notre cas, nous ne pouvons pas utiliser Let's Encrypt car nos sites ne sont
 Dans votre fichier docker-compose.yml, faites en sorte que le service traefik expose le port 443 (port par défaut du HTTPS) et ajoutez les labels nécessaires au service traefik.
 
 Pour vous aider, vous pouvez utiliser de la documentation de Traefik ainsi que cet article de blog : [https://yoandev.co/du-https-en-local-avec-docker-traefik-traefik-me-et-lets-encrypt#mise-en-place-de-traefik](https://yoandev.co/du-https-en-local-avec-docker-traefik-traefik-me-et-lets-encrypt#mise-en-place-de-traefik)
+
+Pour vérifier que cela fonctionne, vous pouvez utiliser la commande `curl -k https://...` sur votre machine virtuelle. Si vous avez fait un port forwarding entre votre PC et la machine virtuelle grâce à VirtualBox, vous aurez un message d'avertissement de votre navigateur que vous devrez passer.
