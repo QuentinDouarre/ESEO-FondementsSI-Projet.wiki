@@ -10,8 +10,8 @@ La collaboration entre élèves est autorisée, mais le simple copier-coller est
 
 ## Rendu
 
-À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) en mettant l'accent sur les difficultés rencontrées. Vous devez aussi me remettre un export de toutes vos machines virtuelles.
+À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) en mettant l'accent sur les difficultés rencontrées. Ce rapport devra être envoyé par mail au plus tard le 5 juin à 23h59.
 
-Une séance de présentation est prévue le 4 juin, durant laquelle vous exposerez votre travail à l'aide d'un diaporama.
+Une séance de présentation est prévue le 8 juin, durant laquelle vous exposerez votre travail à l'aide d'un diaporama.
 
 Bien que facultatif, il est possible de m'envoyer l'état de votre document de suivi à la fin de chaque séance pour recevoir des conseils personnalisés.
