@@ -108,7 +108,7 @@ flowchart TD
     n37 --> n38["Mettre en ligne l'image sur Docker Hub et l'exécuter"]:::Facile
     n38 --> n39@{shape: fork}
     n32 --> n39
-    n39 --> n40["Image personnalisée accessible sur un 3e chemin"]:::Moyen
+    n39 --> n40["Image personnalisée accessible sur un 3e chemin"]:::Facile
 
     n36 --> n30["Page erreur 404"]:::Difficile
     n31 --> n32["1 chemin par site"]:::Moyen
