@@ -7,6 +7,7 @@
 %%{init: { 'logLevel': 'debug', 'theme': 'neutral', "flowchart": { "curve": "linear" } }%%
 flowchart TD
   subgraph legend["Légende"]
+  direction TB
     subgraph legend_difficulte["Difficulté"]
         leg_facile["Facile"]:::Facile
         leg_moyen["Moyen"]:::Moyen
@@ -32,12 +33,17 @@ flowchart TD
     n2 --> n3["Créer un cluster Docker Swarm"]:::Facile
     n3 --> n4["Créer un serveur web"]:::Facile
     n4 --> n5["Mettre en place un reverse proxy"]:::Facile
+    n5 --> n41["Avoir 2 machines dans le cluster Swarm"]:::Facile
+    n41 --> n45["Tester la bascule des services Swarm"]:::Facile
+
 
     %%click n1 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Installer-VirtualBox"
     %%click n2 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-machine-virtuelle-sous-Debian-accessible-en-SSH"
     %%click n3 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-cluster-Docker-Swarm"
     %%click n4 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-un-serveur-web"
     %%click n5 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-place-un-reverse-proxy"
+    %%click n41 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Avoir-2-machines-dans-le-cluster-Swarm"
+    %%click n45 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Tester-la-bascule-des-services-Swarm"
   end
   subgraph s2["Sous-réseau de service"]
     n8["Définir un sous-réseau"]:::Facile --> n9["Affecter le sous-réseau"]:::Facile
@@ -50,7 +56,7 @@ flowchart TD
 
     click n10 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-machine-virtuelle-pare%E2%80%90feu"
     click n11 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Faire-passer-tout-le-trafic-par-le-pare%E2%80%90feu"
-   end
+  end
   subgraph s4["Bastion SSH"]
     n12["Définir ce qu'est un bastion SSH"]:::Facile --> n13["Installer un bastion SSH"]:::Difficile
 
@@ -103,14 +109,19 @@ flowchart TD
     n38 --> n39@{shape: fork}
     n32 --> n39
     n39 --> n40["Image personnalisée accessible sur un 3e chemin"]:::Moyen
-    
-    n36 --> n30["Page erreur 404"]:::Moyen
-    n31 --> n32["1 chemin par site"]:::Difficile
-    n36 --> n33["Site web accessible en https"]:::Moyen
-    n33 --> n43["Créer une redirection http vers https"]:::Moyen
-    n36 --> n41["Avoir 2 machines dans le cluster Swarm"]:::Facile
-    n41 --> n45["Tester la bascule des services Swarm"]:::Facile
+
+    n36 --> n30["Page erreur 404"]:::Difficile
+    n31 --> n32["1 chemin par site"]:::Moyen
     n31 --> n42["Créer une image personnalisée par application web"]:::Moyen
+    n36 --> n46["Mettre en place du Rate limiting"]
+    n36 --> n47["Authentification basique"]
+    n36 --> n48["Header de sécurité"]
+    n36 --> n49["Compression gzip"]
+    n36 --> n50["Ordre de démarrage"]
+    n36 --> n51["Sticky session"]
+    n36 --> n52["Multi-stage build"]
+    n36 --> n53["Gestion des secrets"]
+    n36 --> n54["Circuit breaker"]
 
     click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
     click n34 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mise-en-place-d'un-healthcheck"
@@ -120,11 +131,7 @@ flowchart TD
     click n40 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin"
     click n30 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Page-erreur-404"
     click n32 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/1-chemin-par-site"
-    click n33 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Site-web-accessible-en-https"
-    click n41 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Avoir-2-machines-dans-le-cluster-Swarm"
     click n42 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-image-personnalis%C3%A9e-par-application-web"
-    click n43 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-redirection-http-vers-https"
-    click n45 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Tester-la-bascule-des-services-Swarm"
   end
   s1 --> s2
   s2 --> s3
@@ -159,5 +166,4 @@ flowchart TD
   style s6 fill:#fcfcfccc, color:#000000
   style s7 fill:#fcfcfccc, color:#000000
   style s8 fill:#fcfcfccc, color:#000000
-
 ```
