@@ -7,6 +7,8 @@
   <li><a href="./Cr%C3%A9er-un-cluster-Docker-Swarm">Créer un cluster Docker Swarm</a></li>
   <li><a href="./Cr%C3%A9er-un-serveur-web">Créer un serveur web</a></li>
   <li><a href="./Mettre-en-place-un-reverse-proxy">Mettre en place un reverse proxy</a></li>
+  <li><a href="./Avoir-2-machines-dans-le-cluster-Swarm">Avoir 2 machines dans le cluster Swarm</a></li>
+  <li><a href="./Tester-la-bascule-des-services-Swarm">Tester la bascule des services Swarm</a></li>
 </ul>
 </details>
 -->
@@ -25,13 +27,9 @@
   <li><a href="./Ex%C3%A9cuter-2-applications-web">Exécuter 2 applications web</a></li>
   <li><a href="./Cr%C3%A9er-une-image-personnalis%C3%A9e-par-application-web">Créer une image personnalisée par application web</a></li>
   <li><a href="./Page-erreur-404">Page erreur 404</a></li>
-  <li><a href="./Site-web-accessible-en-https">Site web accessible en https</a></li>
-  <li><a href="./Cr%C3%A9er-une-redirection-http-vers-https">Créer une redirection http vers https</a></li>
   <li><a href="./Mettre-en-ligne-l'image-sur-Docker-Hub-et-l'ex%C3%A9cuter">Mettre en ligne l'image sur Docker Hub et l'exécuter</a></li>
   <li><a href="./1-chemin-par-site">1 chemin par site</a></li>
   <li><a href="./Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin">Image personnalisée accessible sur un 3e chemin</a></li>
-  <li><a href="./Avoir-2-machines-dans-le-cluster-Swarm">Avoir 2 machines dans le cluster Swarm</a></li>
-  <li><a href="./Tester-la-bascule-des-services-Swarm">Tester la bascule des services Swarm</a></li>
 </ul>
 </details>
 
