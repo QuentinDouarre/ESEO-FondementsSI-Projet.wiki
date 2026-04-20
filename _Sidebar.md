@@ -33,6 +33,7 @@
   <li><a href="./Mettre-en-place-du-rate-limiting">Mettre en place du rate limiting</a></li>
   <li><a href="./Authentification-basique">Authentification basique</a></li>
   <li><a href="./Compression-gzip">Compression gzip</a></li>
+  <li><a href="./Injection-de-secret">Injection de secret</a></li>
 </ul>
 </details>
 

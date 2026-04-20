@@ -135,6 +135,7 @@ flowchart TD
     click n47 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Authentification-basique"
     click n46 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-place-du-rate-limiting"
     click n49 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Compression-gzip"
+    click n53 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Injection-de-secret"
   end
   s1 --> s2
   s2 --> s3
