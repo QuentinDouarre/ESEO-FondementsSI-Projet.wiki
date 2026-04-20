@@ -1,0 +1,3 @@
+Le rate limiting sert à limiter le nombre de requêtes qu’un utilisateur ou un système peut envoyer sur une période donnée, afin d’éviter la surcharge des serveurs. Il permet aussi de prévenir les abus, comme les attaques par déni de service ou le spam, en contrôlant l’accès aux ressources.
+
+Au niveau de traefik, mettez en place un rate limiting de 1 requête toutes les 3 secondes sur votre service nginx
