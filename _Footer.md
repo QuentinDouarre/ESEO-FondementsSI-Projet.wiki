@@ -113,7 +113,7 @@ flowchart TD
     n36 --> n30["Page erreur 404"]:::Difficile
     n31 --> n32["1 chemin par site"]:::Moyen
     n31 --> n42["Créer une image personnalisée par application web"]:::Moyen
-    n36 --> n46["Mettre en place du Rate limiting"]::Facile
+    n36 --> n46["Mettre en place du Rate limiting"]:::Facile
     n36 --> n47["Authentification basique"]:::Moyen
     n36 --> n48["Header de sécurité"]
     n36 --> n49["Compression gzip"]
