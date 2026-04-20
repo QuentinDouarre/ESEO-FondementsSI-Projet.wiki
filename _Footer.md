@@ -120,7 +120,7 @@ flowchart TD
     n36 --> n50["Ordre de démarrage"]
     n36 --> n51["Sticky session"]
     n36 --> n52["Multi-stage build"]
-    n36 --> n53["Gestion des secrets"]
+    n37 --> n53["Injection de secret"]:::Moyen
     n36 --> n54["Circuit breaker"]
 
     click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
