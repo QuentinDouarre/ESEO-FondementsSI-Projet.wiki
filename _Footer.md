@@ -114,7 +114,7 @@ flowchart TD
     n31 --> n32["1 chemin par site"]:::Moyen
     n31 --> n42["Créer une image personnalisée par application web"]:::Moyen
     n36 --> n46["Mettre en place du Rate limiting"]
-    n36 --> n47["Authentification basique"]
+    n36 --> n47["Authentification basique"]:::Moyen
     n36 --> n48["Header de sécurité"]
     n36 --> n49["Compression gzip"]
     n36 --> n50["Ordre de démarrage"]
@@ -132,6 +132,7 @@ flowchart TD
     click n30 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Page-erreur-404"
     click n32 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/1-chemin-par-site"
     click n42 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-image-personnalis%C3%A9e-par-application-web"
+    click n47 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Authentification-basique"
   end
   s1 --> s2
   s2 --> s3
