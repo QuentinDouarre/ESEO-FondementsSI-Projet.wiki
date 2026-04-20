@@ -30,6 +30,7 @@
   <li><a href="./Mettre-en-ligne-l'image-sur-Docker-Hub-et-l'ex%C3%A9cuter">Mettre en ligne l'image sur Docker Hub et l'exécuter</a></li>
   <li><a href="./1-chemin-par-site">1 chemin par site</a></li>
   <li><a href="./Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin">Image personnalisée accessible sur un 3e chemin</a></li>
+  <li><a href="./Mettre-en-place-du-rate-limiting">Mettre en place du rate limiting</a></li>
   <li><a href="./Authentification-basique">Authentification basique</a></li>
 </ul>
 </details>
