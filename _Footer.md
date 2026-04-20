@@ -115,7 +115,7 @@ flowchart TD
     n31 --> n42["Créer une image personnalisée par application web"]:::Moyen
     n36 --> n46["Mettre en place du Rate limiting"]:::Facile
     n36 --> n47["Authentification basique"]:::Moyen
-    n36 --> n48["Header de sécurité"]
+    %%n36 --> n48["Header de sécurité"]
     n36 --> n49["Compression gzip"]
     n36 --> n50["Ordre de démarrage"]
     n36 --> n51["Sticky session"]
