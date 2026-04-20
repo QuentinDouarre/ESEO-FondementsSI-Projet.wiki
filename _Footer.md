@@ -116,7 +116,7 @@ flowchart TD
     n36 --> n46["Mettre en place du Rate limiting"]:::Facile
     n36 --> n47["Authentification basique"]:::Moyen
     %%n36 --> n48["Header de sécurité"]
-    n36 --> n49["Compression gzip"]
+    n36 --> n49["Compression gzip"]:::Facile
     n36 --> n50["Ordre de démarrage"]
     n36 --> n51["Sticky session"]
     n36 --> n52["Multi-stage build"]
@@ -134,6 +134,7 @@ flowchart TD
     click n42 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Cr%C3%A9er-une-image-personnalis%C3%A9e-par-application-web"
     click n47 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Authentification-basique"
     click n46 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Mettre-en-place-du-rate-limiting"
+    click n49 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Compression-gzip"
   end
   s1 --> s2
   s2 --> s3

@@ -32,6 +32,7 @@
   <li><a href="./Image-personnalis%C3%A9e-accessible-sur-un-3e-chemin">Image personnalisée accessible sur un 3e chemin</a></li>
   <li><a href="./Mettre-en-place-du-rate-limiting">Mettre en place du rate limiting</a></li>
   <li><a href="./Authentification-basique">Authentification basique</a></li>
+  <li><a href="./Compression-gzip">Compression gzip</a></li>
 </ul>
 </details>
 
