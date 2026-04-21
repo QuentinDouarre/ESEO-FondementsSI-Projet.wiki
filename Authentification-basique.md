@@ -2,6 +2,6 @@ L'authentification basique (Basic Auth) est un mécanisme d'authentification HTT
 
 Traefik permet de mettre en place ce type d'authentification via un middleware `basicAuth`. Les mots de passe doivent être hachés avec l'algorithme MD5, SHA1 ou bcrypt. Il est recommandé d'utiliser bcrypt.
 
-Ajoutez le middleware `basicAuth` à votre Nginx correspondant au login "ESEO" et le mot de passe "FondementsDesSI"
+Ajoutez le middleware `basicAuth` à votre Nginx correspondant au login "ESEO" et au mot de passe "FondementsDesSI"
 
 Pour vérifier que votre configuration fonctionne grâce à la commande curl, accédez à l'URL de votre service depuis un navigateur : une fenêtre de connexion doit apparaître. Si vous entrez des credentials incorrects, le serveur doit renvoyer une erreur `401 Unauthorized`. 

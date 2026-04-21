@@ -2,7 +2,7 @@
 > Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
 
 > [!WARNING]  
-> Il se peut que vous n'ayez pas assez de RAM sur votre PC pour réaliser cette tâche, si tel est le cas ne réalisez pas cette tâche.
+> Il se peut que vous n'ayez pas assez de RAM sur votre PC pour réaliser cette tâche, si tel est le cas, ne réalisez pas cette tâche.
 
 Un firewall (pare-feu) est un dispositif de sécurité réseau qui contrôle le trafic entrant et sortant selon des règles définies. Il protège contre les accès non autorisés, les cyberattaques et préserve l'intégrité des données en filtrant les connexions suspectes.
 

@@ -1,3 +1,3 @@
 Les secrets Docker Swarm permettent de distribuer des données sensibles (mots de passe, certificats, fichiers de configuration) aux services de manière sécurisée et chiffrée. Contrairement aux variables d'environnement, les secrets sont chiffrés au repos et en transit, et ne sont accessibles qu'aux services qui en ont explicitement besoin.
 
-Faites en sorte d'injecter un fichier `index.html` personnalisée dans votre service Nginx en tant que secret Docker Swarm et qu'il soit servi comme page d'accueil.
+Faites en sorte d'injecter un fichier `index.html` personnalisé dans votre service Nginx en tant que secret Docker Swarm, et qu'il soit servi comme page d'accueil.

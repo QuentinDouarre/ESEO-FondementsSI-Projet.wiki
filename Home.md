@@ -12,7 +12,7 @@ Il est fortement conseillé de commencer par les parties `Docker Swarm et Traefi
 
 ## Rendu
 
-À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) en mettant l'accent sur les difficultés rencontrées. Des captures d'écran prouvant que la tâche fonctionne doivent être ajouté pour la faire valider. Ce rapport devra être envoyé par mail au plus tard le 5 juin à 23h59.
+À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) en mettant l'accent sur les difficultés rencontrées. Des captures d'écran prouvant que la tâche fonctionne doivent être ajoutées pour la faire valider. Ce rapport devra être envoyé par mail au plus tard le 5 juin à 23h59.
 
 Une séance de présentation est prévue le 8 juin, durant laquelle vous exposerez votre travail à l'aide d'un diaporama.
 

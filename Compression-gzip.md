@@ -2,4 +2,4 @@ La compression gzip est un mécanisme qui réduit la taille des réponses HTTP e
 
 Activez la compression gzip sur votre service Nginx via le middleware `compress` de Traefik.
 
-Pour vérifier que la compression fonctionne, trouvez comment activer la compression gzip avec curl et comment afficher le nombre d'octet transmis. Vous pourrez ainsi comparer avec et sans compression gzip.
+Pour vérifier que la compression fonctionne, trouvez comment activer la compression gzip avec curl et comment afficher le nombre d'octets transmis. Vous pourrez ainsi comparer avec et sans compression gzip.

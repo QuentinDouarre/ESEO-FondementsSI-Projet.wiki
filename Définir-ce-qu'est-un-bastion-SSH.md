@@ -1,1 +1,1 @@
-Définissez ce qu'est un bastion SSH et pourquoi est-ce utile.
+Définissez ce qu'est un bastion SSH et pourquoi c'est utile.
