@@ -8,9 +8,11 @@ La collaboration entre élèves est autorisée, mais le simple copier-coller est
 
 À la fin de chaque page, vous trouverez un schéma interactif avec des éléments cliquables et un code couleur indiquant le niveau de difficulté (voir la légende).
 
+Il est fortement conseillé de commencer par les parties `Docker Swarm et Traefik`, `Sous-réseau de service` et `Sous-réseau de management`. Les parties `Bastion SSH` et `Firewall` doivent être réalisées en dernier car leur difficulté est bien plus importante.
+
 ## Rendu
 
-À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) en mettant l'accent sur les difficultés rencontrées. Ce rapport devra être envoyé par mail au plus tard le 5 juin à 23h59.
+À l'issue du projet, vous devrez soumettre un document détaillant toutes vos actions (terminées ou non) en mettant l'accent sur les difficultés rencontrées. Des captures d'écran prouvant que la tâche fonctionne doivent être ajouté pour la faire valider. Ce rapport devra être envoyé par mail au plus tard le 5 juin à 23h59.
 
 Une séance de présentation est prévue le 8 juin, durant laquelle vous exposerez votre travail à l'aide d'un diaporama.
 
