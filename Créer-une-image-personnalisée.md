@@ -4,7 +4,7 @@
 > Tout comme Python, le langage Javascript est un langage interprété et non compilé. Il est donc nécessaire d'utiliser un programme externe appelé interpréteur pour exécuter le code.  
 
 Pour rappel, la création des images Docker se fait grâce à un fichier Dockerfile et se construit grâce à la commande `docker build -t <NOM DE L'IMAGE> .`. Dans votre fichier Dockerfile, vous aurez besoin des instructions `FROM`, `COPY`, `WORKDIR`, `RUN`, `EXPOSE` et `CMD`.  
-Durant l'écriture de votre fichier Dockerfile, dans l'instruction `FROM`, je vous conseille de vous baser sur l'image de Bitnami : https://hub.docker.com/r/bitnami/node/  
+Durant l'écriture de votre fichier Dockerfile, dans l'instruction `FROM`, je vous conseille de vous baser sur la Docker Hardened Images : dhi.io/node:25
 L'installation des dépendances se fait grâce à la commande `npm install`
 
 Le fichier `index.js` à intégrer dans votre image :
