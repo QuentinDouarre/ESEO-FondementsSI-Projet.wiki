@@ -116,7 +116,6 @@ flowchart TD
     n36 --> n46["Mettre en place du Rate limiting"]:::Facile
     n36 --> n47["Authentification basique"]:::Moyen
     n36 --> n49["Compression gzip"]:::Facile
-    n36 --> n50["Ordre de démarrage"]:::Facile
     n37 --> n53["Injection de secret"]:::Moyen
 
     click n31 "https://github.com/QuentinDouarre/ESEO-FondementsSI-Projet/wiki/Ex%C3%A9cuter-2-applications-web"
