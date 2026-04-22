@@ -5,10 +5,10 @@ Durant les TP, vous avez d'ores et déjà exécuté 2 serveurs web sur la même 
 
 Pour ce projet, inspirez-vous du fichier docker-compose.yml que vous avez construit lors des TP pour répondre aux exigences suivantes (certaines peuvent être déjà satisfaites) :
 - Nginx
-  - Image durcie (*hardened*) officielle de Docker `dhi.io/nginx:1.30ˋ
+  - Image durcie (*hardened*) officielle de Docker `dhi.io/nginx:1.30`
   - Redirection du port d'écoute du conteneur sur le port 8081 de la machine virtuelle
   - Le service se nomme web-nginx
 - Apache httpd
-  - Image durcie (*hardened*) officielle de Docker ˋdhi.io/httpd:2ˋ
+  - Image durcie (*hardened*) officielle de Docker `dhi.io/httpd:2`
   - Redirection du port d'écoute du conteneur sur le port 8082 de la machine virtuelle
   - Le service se nomme web-httpd
