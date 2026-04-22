@@ -2,5 +2,4 @@ Un IPAM (IP Address Management) est un outil permettant de gérer, planifier et 
 
 Étant donné qu’un IPAM repose sur un système de stockage de données, il n’est pas recommandé de l’exécuter en mode Swarm. Bien que ce soit techniquement possible, cela nécessiterait la mise en place d’un système de stockage distribué, ce qui peut s’avérer complexe à déployer. Si vous avez déjà créé une machine virtuelle pour le service DHCP, vous pouvez y installer PHPIPAM (avec ou sans Docker). Sinon, il est également possible d’installer PHPIPAM sur l’un des nœuds de votre cluster, mais en utilisant Docker Compose plutôt que Swarm.
 
-Installation via Docker (section `Docker Standalone`) : https://hub.docker.com/r/phpipam/phpipam-www  
 Installation sans Docker : https://phpipam.net/documents/installation/
