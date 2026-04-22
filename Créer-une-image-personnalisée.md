@@ -16,11 +16,11 @@ const app = express()
 const port = 80
 
 app.get('/', (req, res) => {
-  res.send('Application Javascript depuis une image personnalisée : Ok')
+  res.send('Application créée depuis une image personnalisée : Ok')
 })
 
 app.listen(port, () => {
-  console.log(`Exécution sur le port ${port} du conteneur`)
+  console.log(`Exécution sur le port ${port} du conteneur de l’image personnalisée`)
 })
 ```
  
@@ -29,7 +29,7 @@ Le fichier `package.json` nécessaire à l'installation des dépendances Javascr
 ```json
 {
   "name": "eseo-fondements-si-express",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
