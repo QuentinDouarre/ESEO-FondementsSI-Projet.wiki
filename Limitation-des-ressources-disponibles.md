@@ -1,5 +1,5 @@
 > [!NOTE]  
-> Docker s'appuie sur une fonctionnalité native de Linux appelée les controls group. Il est tout à fait possible de réaliser cette limitation en dehors de Docker
+> Docker s'appuie sur une fonctionnalité native de Linux appelée les controls group. Il est tout à fait possible de réaliser cette limitation pour n’importe quel programme
 
 Plusieurs conteneurs peuvent s'exécuter sur la même machine virtuelle. Si un conteneur utilise une très grande quantité de mémoire RAM de façon constante, alors les autres conteneurs risquent de tomber en erreur faute de mémoire suffisante. Pour pallier ce problème, Docker permet de limiter la quantité de ressources disponibles à un conteneur (autant sur l'aspect RAM que processeur).
 
