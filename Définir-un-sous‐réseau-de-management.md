@@ -4,4 +4,4 @@ Dans notre cas, il est préférable de segmenter le réseau utilisé pour le man
 Prenez le réseau d'adresses privées de classe B et calculez le segment permettant d'obtenir 5 000 adresses IP.  
 Vous devez obtenir la première adresse IP (adresse du réseau), la deuxième adresse IP (première adresse du réseau utilisable) et la dernière adresse IP (adresse de broadcast du réseau).
 
-Pour rappel, un exercice corrigé avec la méthode de calcul se trouve dans le diaporama de la séance 2.
+Pour rappel, un exercice corrigé avec la méthode de calcul se trouve dans le diaporama de l'une des séances.
