@@ -11,4 +11,4 @@ docker exec -it <ID DU CONTENEUR> bash
 echo 'return 503;' > /etc/nginx/conf.d/temporarily_down.conf
 nginx -s reload
 ```
-À la suite de ce test, lorsque vous faites un `docker service ps`, le service devrait dans un premier temps être unhealthy puis un nouveau conteneur devrait remplacer l'ancien. Si ce comportement n'est pas constaté alors votre healthcheck ne fonctionne pas correctement. Une capture d'écran du service unhealthy est obligatoire pour valider cette tâche.
+À la suite de ce test, lorsque vous faites un `docker service ps`, le service devrait dans un premier temps être unhealthy puis un nouveau conteneur devrait remplacer l'ancien. Si ce comportement n'est pas constaté, alors votre healthcheck ne fonctionne pas correctement. Une capture d'écran du service unhealthy est obligatoire pour valider cette tâche.
