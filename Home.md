@@ -8,7 +8,7 @@ La collaboration entre élèves est autorisée, mais le simple copier-coller est
 
 À la fin de chaque page, vous trouverez un schéma interactif avec des éléments cliquables et un code couleur indiquant le niveau de difficulté (voir la légende). Les liens de dépendances entre tâches sont symbolisés par des flèches.
 
-Il est fortement conseillé de commencer par les parties `Docker Swarm et Traefik`, `Sous-réseau de service` puis `Sous-réseau de management`. Les parties `Bastion SSH` et `Firewall` doivent être réalisées en dernier car leur difficulté est bien plus importante. Vous pouvez commencer une partie sans forcément avoir fini la précédente.
+Il est fortement conseillé de commencer par les parties `Docker Swarm et Traefik`, `Sous-réseau de service` puis `Sous-réseau de management`. Les parties `Bastion SSH` et `Firewall` doivent être réalisées en dernier car leur difficulté est bien plus importante. Vous pouvez commencer une partie sans forcément avoir fini la précédente si aucune flèche ne les relie.
 
 ## Rendu
 
