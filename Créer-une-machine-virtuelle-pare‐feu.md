@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
+> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure.
 
 > [!WARNING]  
 > Il se peut que vous n'ayez pas assez de RAM sur votre PC pour réaliser cette tâche, si tel est le cas, ne réalisez pas cette tâche.

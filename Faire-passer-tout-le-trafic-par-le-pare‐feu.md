@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
+> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure.
 
 La passerelle est le chemin par lequel tout le trafic d’un ordinateur est acheminé pour communiquer avec une autre machine. Sur un ordinateur Windows, vous pouvez afficher la passerelle en exécutant la commande `ipconfig` dans le terminal.
 

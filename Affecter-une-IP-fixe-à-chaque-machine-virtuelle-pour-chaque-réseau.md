@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
+> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure.
 
 Suite à la désactivation du DHCP sur tous les réseaux, les machines virtuelles n’obtiendront plus d'adresse IP automatiquement. Il est donc nécessaire de leur affecter une adresse fixe.
 

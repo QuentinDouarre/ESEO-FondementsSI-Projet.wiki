@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
+> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure.
 
 Grâce au réseau calculé dans la section précédente, il est maintenant possible d'affecter à votre (ou vos) machine(s) virtuelle(s) une adresse IP dans le réseau.
 

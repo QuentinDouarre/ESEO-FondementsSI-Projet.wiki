@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure
+> Cette tâche n'est pas faisable si je vous ai fourni des machines virtuelles sur Azure.
 
 Installez et configurez un serveur DHCP sur la machine virtuelle que vous venez de créer.
 
