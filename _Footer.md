@@ -104,7 +104,7 @@ flowchart TD
     n36 --> n31["Exécuter 2 applications web"]:::Facile
     n36 --> n34["Mise en place d'un healthcheck"]:::Moyen
     n36 --> n35["Limitation des ressources disponibles"]:::Facile
-    n36 --> n37["Créer une image personnalisée"]:::Facile
+    n36 --> n37["Créer une image personnalisée"]:::Moyen
     n37 --> n38["Mettre en ligne l'image sur Docker Hub et l'exécuter"]:::Facile
     n38 --> n39@{shape: fork}
     n32 --> n39
