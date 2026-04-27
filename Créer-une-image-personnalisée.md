@@ -5,7 +5,7 @@
 
 Pour rappel, la création des images Docker se fait grâce à un fichier Dockerfile et se construit grâce à la commande `docker build -t <NOM DE L'IMAGE> .`.  
 Dans votre fichier Dockerfile, vous aurez besoin des instructions `FROM`, `COPY`, `WORKDIR`, `RUN`, `EXPOSE` et `CMD`.  
-Durant l'écriture de votre fichier Dockerfile, dans l'instruction `FROM`, je vous conseille de vous baser sur les Docker Hardened Images : `dhi.io/node:25`  
+Durant l'écriture de votre fichier Dockerfile, dans l'instruction `FROM`, je souhaite que vous vous basiez sur les Docker Hardened Images : `dhi.io/node:25`  
 L'installation des dépendances se fait grâce à la commande `npm install`.
 
 Le fichier `index.js` à intégrer dans votre image :
